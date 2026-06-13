@@ -5,7 +5,13 @@
 Mako Simple Video Maker turns your audio — podcasts, conversations, interviews, music, voiceovers — into a finished video with a modern, animated audio visualizer. No editing skills, no timeline, no complicated software. Load your audio, pick a style, hit **Start**.
 
 ![Mako Simple Video Maker](logo.png)
+## 📸 Screenshots
 
+![Screenshot 1](SS1.jpg)
+
+![Screenshot 2](SS2.jpg)
+
+![Screenshot 3](SS3.jpg)
 ---
 
 ## ✨ What it does
