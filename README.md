@@ -1,4 +1,9 @@
 # 🎬 Mako Simple Video Maker
+## ⬇️ Download
+
+**[➡️ Download the installer (latest release)](../../releases/latest)**
+
+Just download `MakoSimpleVideoMaker_Setup.exe`, run it, and you're ready to go.
 
 **Got audio but need a video to post on YouTube, Facebook, TikTok, Instagram or anywhere else? This app is for you.**
 
